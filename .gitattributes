@@ -11,3 +11,6 @@ gradlew text eol=lf
 
 # Binários
 *.jar binary
+
+# Linguist: os HTML sao amostras de paginas usadas nos testes dos adaptadores, nao codigo do app
+buscador/src/test/resources/amostras/** linguist-detectable=false
